@@ -39,10 +39,9 @@ function App() {
 
   return(
     <div className="container">
-      <h1>Cálculo de IMC</h1><br />
-      <p>Veja como está o seu índice de massa corporal e como se classifica</p><br />
+      <h1>Cálculo de IMC</h1>
+      <h3>Veja como está o seu índice de massa corporal e como se classifica</h3>
       <p><i>Nota: O IMC não diferencia massa muscular de massa gorda e deve ser complementado com outros exames médicos, como a medição da circunferência abdominal.</i></p>
-      <br />
       <form>
         <label htmlFor="peso">Peso (kg): </label>
         <input type="Number" name="peso" placeholder="exemplo: 65" onChange={e => setPeso(Number(e.target.value))} />
